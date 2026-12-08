@@ -1,6 +1,9 @@
 # bsgv58
 brawl stars server on v58 in go
 
+![uhh](https://raw.githubusercontent.com/noampro900/bsgv58/refs/heads/main/screenshot%20(2).jpeg)
+![uhh2](https://raw.githubusercontent.com/noampro900/bsgv58/refs/heads/main/screenshot%20(1).jpeg)
+
 ## how to play ##
 # pc:
 exctract the zip: [zip](https://github.com/noampro900/bsgv58/raw/refs/heads/main/bsgv58.zip)
